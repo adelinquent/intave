@@ -1,0 +1,5 @@
+name: ACLogPush
+version: 1.0.0
+main: dev.aclogpush.LogPushPlugin
+author: your-team
+softdepend: [Intave]

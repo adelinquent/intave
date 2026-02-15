@@ -1,0 +1,17 @@
+push:
+  host: "127.0.0.1"
+  port: 8080
+  path: "/api/ac/logs"
+  expected-response-ip: "127.0.0.1"
+
+  token: "CHANGE_ME"
+  hmac-secret: ""
+
+  interval-seconds: 2
+  batch-size: 100
+
+  initial-backoff-seconds: 2
+  max-backoff-seconds: 60
+
+  connect-timeout-ms: 3000
+  read-timeout-ms: 3000
